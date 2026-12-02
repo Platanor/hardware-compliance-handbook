@@ -7,6 +7,7 @@
 > - **Provenance:** the two official PDFs (`C(2025)618_0.pdf` — decision body, 9 pp., certified copy signed for the Secretary-General by Martine Deprez; `C(2025)618_1.pdf` — ANNEXES 1 to 2, 11 pp.) were retrieved from the transparency register by Denys on 2026-07-22 and supplied for transcription, after the register's file API returned HTTP 503 to automated requests.
 > - **Conversion:** transcribed from the PDF text layer; running headers/footers dropped, Annex I rendered as tables. Wording unmodified; two typos in the original are marked *[sic]*.
 > - **No checksum recorded** — the PDFs were supplied inline rather than as files on disk. If a hash is wanted, re-download from the register and record it then.
+> - Legal text: © European Union, reuse under Commission Decision 2011/833/EU. Annotations in this file: CC BY 4.0, Hardware Compliance Knowledge Base.
 >
 > **This replaces an earlier partial copy** taken from a third-party mirror that held the decision body only. Annex I — the operative list of 41 standards and their deadlines — is now present.
 

@@ -1,0 +1,43 @@
+Hardware Compliance Knowledge Base
+Copyright © 2026 Platanor Technologies
+
+This work - the Hardware Compliance Knowledge Base (all files in this repository, unless an individual file states otherwise) - is licensed under the Creative Commons Attribution 4.0 International License.
+
+The full legal code is in the LICENSE file and at
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+
+EXCEPTION: primary-sources/
+
+The texts of EU legal acts in primary-sources/ (regulations, directives,
+decisions) are not our work and are not licensed under CC BY 4.0.
+Legal text: © European Union. Their reuse is governed by Commission
+Decision 2011/833/EU on the reuse of Commission documents; the original
+source is EUR-Lex (https://eur-lex.europa.eu). Each file in that folder
+states this in its provenance header.
+
+Our own headers and annotations in those files (the provenance header and
+the "Key locations" tables) are licensed under CC BY 4.0, like the rest of
+this repository.
+
+
+PAID STANDARDS
+
+We do not reproduce the text of paid standards (EN, IEC, ISO, ETSI). This
+repository only cites and refers to them; obtain the text from the
+rights-holder.
+
+
+HOW TO ATTRIBUTE
+
+Use this line, with a link to the repository:
+
+  Hardware Compliance Knowledge Base by Platanor Technologies (https://platanor.com), licensed under CC BY 4.0
+  https://github.com/Platanor/hardware-compliance-handbook
+
+If you changed the material, say so.
+
+
+NOT LEGAL ADVICE
+
+The materials in this repository are general information, not legal advice.

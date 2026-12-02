@@ -7,6 +7,8 @@
 > **Coverage:** enacting terms (Articles 1–69, complete) and the Annex ("Requirements to be met by conformity assessment bodies", complete). **Recitals (preamble) were not captured** — only the operative articles and the Annex. If you need a recital, go to the authoritative EUR-Lex page linked above.
 >
 > **Authoritative version:** always defer to the official EUR-Lex text (and the Official Journal PDF) over this copy in case of any discrepancy. This is a working mirror for LLM/RAG convenience, not a legal source of record.
+>
+> Legal text: © European Union, reuse under Commission Decision 2011/833/EU. Annotations in this file: CC BY 4.0, Hardware Compliance Knowledge Base.
 
 ## Key locations
 

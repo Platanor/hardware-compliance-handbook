@@ -6,6 +6,7 @@
 > - **Retrieved:** 2026-07-22 · SHA-256 of retrieved HTML: `d82424d16fab54a45fb5024d4358b9de3dbe9e3f8addc64feaf6d00382dc8406`
 > - **Conversion:** HTML → Markdown (tags stripped, bare enumerators rejoined to their text, `ANNEX`/`CHAPTER`/`Article` promoted to headings). Wording is unmodified; original page layout and footnote markers are not preserved.
 > - **Authoritative version:** the Official Journal text at the URL above. This copy exists so that checks cite the regulation itself rather than a paraphrase of it.
+> - Legal text: © European Union, reuse under Commission Decision 2011/833/EU. Annotations in this file: CC BY 4.0, Hardware Compliance Knowledge Base.
 
 ---
 

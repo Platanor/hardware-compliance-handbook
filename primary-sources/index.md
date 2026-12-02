@@ -24,7 +24,7 @@ This folder contains the **full official text** of the regulations and related a
 
 ## Right to reproduce
 
-These are official texts of EU acts (Official Journal), not our own authored content — the CC BY 4.0 license in the repository's `README.md` applies to **our** analytical files, not to these primary sources. Official EU legislative text may be reproduced provided the source is acknowledged (the Commission's document-reuse policy) — the source and retrieval date are given in each file's header.
+These are official texts of EU acts (Official Journal), not our own authored content — the CC BY 4.0 license (see the repository's [`NOTICE`](../NOTICE)) applies to **our** files and to our own headers and annotations in this folder, not to the legal text of these primary sources. Official EU legislative text may be reproduced provided the source is acknowledged (the Commission's document-reuse policy) — the source and retrieval date are given in each file's header.
 
 The legal basis for this is **Commission Decision 2011/833/EU** on the reuse of Commission documents, as reflected in the [EUR-Lex legal notice](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html): legal texts published on EUR-Lex may be reproduced for both commercial and non-commercial purposes, provided the source is acknowledged, the content is not altered in a way that distorts its original meaning, and the copy is not presented as the official/authentic version — only the printed or authenticated electronic Official Journal is authentic. That third condition is why every file in this folder carries a provenance header noting it is **not** the authoritative version and pointing to the original EUR-Lex source.
 

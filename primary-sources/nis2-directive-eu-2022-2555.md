@@ -7,6 +7,7 @@
 > - **Coverage of this copy:** Enacting terms (Articles 1–46, complete) and Annexes I and II (complete, both sector lists). Recitals (preamble) are only partially captured — the first ~57 of 139 recitals were retrieved; the rest were not needed for the operative-text sourcing this repository does and are not reproduced here. **Annex III (correlation table with the repealed NIS1 directive) was not captured** — it is procedural (maps old article numbers to new ones) and not needed for compliance guidance.
 > - **Conversion:** extracted via the rendered page's `innerText` for the enacting-terms and annex containers, in overlapping chunks assembled together. Article and Annex headings promoted to Markdown headings. Wording is the same as the rendered OJ text; page chrome (navigation, cookie banners) stripped. Not independently checked character-by-character against the OJ PDF.
 > - **Authoritative version:** the Official Journal text at the URL above (OJ L 333, 27.12.2022, p. 80). This copy exists so that checks cite the directive itself rather than a paraphrase of it.
+> - Legal text: © European Union, reuse under Commission Decision 2011/833/EU. Annotations in this file: CC BY 4.0, Hardware Compliance Knowledge Base.
 > - **NOTE ON PARTIAL CAPTURE:** unlike the CRA and RED primary-source files in this folder, this file's recitals section is incomplete. If a check turns on the wording of a specific recital numbered above ~57, that recital is **not** in this file — fetch it fresh from the OJ before relying on it.
 
 ---

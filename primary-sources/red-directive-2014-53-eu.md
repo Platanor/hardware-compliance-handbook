@@ -8,6 +8,7 @@
 > - **Verified on retrieval:** Article 3(3) points (a)–(i) present verbatim; 52 article headings, Chapters I–VII and Annexes I–VIII all present; document ends with the Statement of the European Parliament as in the OJ.
 > - **Version:** the **original** act as published in OJ L 153, 22.5.2014 — *not* consolidated. See the amendment note below before quoting any article other than Article 3.
 > - **Authoritative version:** the Official Journal text at the URL above. This copy exists so that checks cite the directive itself rather than a paraphrase of it.
+> - Legal text: © European Union, reuse under Commission Decision 2011/833/EU. Annotations in this file: CC BY 4.0, Hardware Compliance Knowledge Base.
 
 ---
 
