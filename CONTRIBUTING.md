@@ -24,7 +24,9 @@ Thanks for wanting to help. This repository only stays useful if it stays accura
 - **Small fixes** (a date, a broken link, a typo): open a pull request directly.
 - **Anything bigger** (a new file, a substantive rewrite, a disputed interpretation): open an issue first so we can agree on scope before you put in the work.
 - **New primary-source files**: include the provenance header. A file without one won't be merged, since the whole point of that folder is that every text in it is traceable.
+- **Contributions to `primary-sources/`** are accepted only as the exact text from EUR-Lex, with the provenance header (including the licence line used in the existing files) and without any change to the content of the act.
 - Cite your source in the PR description — a EUR-Lex link, a CELEX number, an official publication. This is what lets a reviewer (or an LLM reading this repo later) tell "checked" content apart from "someone said so."
+- **Licence of contributions:** By submitting a contribution you confirm that it is your own work (or that you have the right to submit it) and that it is licensed to Platanor Technologies and to everyone else under the same CC BY 4.0 licence as the rest of this repository.
 
 ## Review
 
