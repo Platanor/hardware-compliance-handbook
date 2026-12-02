@@ -2,6 +2,10 @@
 
 > Public, fact-checked knowledge base on EU hardware/IoT cybersecurity law — the Cyber Resilience Act (Regulation (EU) 2024/2847), the Radio Equipment Directive (Directive 2014/53/EU + cybersecurity delegated act), the NIS2 Directive (Directive (EU) 2022/2555), and the Cybersecurity Act / EUCC (Regulation (EU) 2019/881) — maintained by Platanor Technologies (platanor.com), an embedded security firm for IoT/hardware manufacturers in the EU. All content is in English. NOT legal advice — see README.md.
 
+License: CC BY 4.0 — all files in this repository, unless an individual file states otherwise. Exception: the texts of EU legal acts in primary-sources/ are © European Union, reuse under Commission Decision 2011/833/EU; our annotations in those files are CC BY 4.0. See NOTICE.
+
+Cite as: Hardware Compliance Knowledge Base by Platanor Technologies (https://platanor.com), licensed under CC BY 4.0 — https://github.com/Platanor/hardware-compliance-handbook
+
 ## Processed guides — CRA (shorter, fact-checked against primary source)
 
 - [cra/overview.md](cra/overview.md): CRA regulation overview — scope, structure, chapters and annexes
@@ -11,6 +15,7 @@
 - [cra/obligations-by-role.md](cra/obligations-by-role.md): Manufacturer, importer, distributor obligations (Chapter II)
 - [cra/timeline-deadlines.md](cra/timeline-deadlines.md): Key deadlines and transitional provisions
 - [cra/vulnerability-reporting.md](cra/vulnerability-reporting.md): Vulnerability and incident reporting (Article 14)
+- [cra/standards-en-40000.md](cra/standards-en-40000.md): EN 40000 — the first CRA standards: status, what each part asks, effect on conformity route, what to do now
 - [cra/penalties-enforcement.md](cra/penalties-enforcement.md): Penalties and market surveillance
 - [cra/self-assessment-maturity-model.md](cra/self-assessment-maturity-model.md): ENISA SME Cyber Resilience Maturity Assessment Model
 - [cra/faq.md](cra/faq.md): Practical FAQ for hardware/IoT manufacturers
@@ -66,5 +71,7 @@
 
 ## Optional
 
-- [README.md](README.md): Full disclaimer, methodology, and CC BY 4.0 license terms for the processed guides
-- [LICENSE](LICENSE): License text
+- [README.md](README.md): Full disclaimer, methodology, and license summary
+- [NOTICE](NOTICE): License scope, the primary-sources/ exception, and how to attribute
+- [LICENSE](LICENSE): CC BY 4.0 legal code
+- [CONTRIBUTING.md](CONTRIBUTING.md): What belongs here, how to submit, and the licence of contributions

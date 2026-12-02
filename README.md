@@ -1,6 +1,6 @@
 # Hardware Compliance Knowledge Base
 
-**A fact-checked, open reference on the EU laws that govern hardware and IoT cybersecurity — CRA, RED, NIS2, and the Cybersecurity Act/EUCC, in one place instead of four.**
+**A fact-checked, open reference on the EU laws that govern hardware and IoT cybersecurity — CRA, RED, NIS2, and the Cybersecurity Act/EUCC, in one place instead of four — plus practical guidance on SBOM and VEX.**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Regulations covered](https://img.shields.io/badge/regulations-CRA%20%7C%20RED%20%7C%20NIS2%20%7C%20CSA%2FEUCC-blue)](#repository-structure) [![Maintained by](https://img.shields.io/badge/maintained%20by-Platanor%20Technologies-2f855a)](https://platanor.com)
 
@@ -132,7 +132,7 @@ However you install it, this remains a knowledge base, not a certified complianc
 
 ## Status
 
-Actively growing. Currently 23 processed documents across four regulations (CRA, RED, NIS2, CSA/EUCC), 8 primary-source mirrors, 4 files in `resources/` (2 independent third-party write-ups plus 2 of our own cross-cutting guides), and 3 files in `sbom/` (SBOM formats, VEX, and worked examples in both CycloneDX and SPDX); more material is planned as the underlying legislation develops (new harmonised standards, delegated/implementing acts, Commission guidance, and the still-unmirrored EUCC scheme implementing act).
+Actively growing. Currently 24 processed documents across four regulations (CRA, RED, NIS2, CSA/EUCC), 8 primary-source mirrors, 4 files in `resources/` (2 independent third-party write-ups plus 2 of our own cross-cutting guides), and 3 files in `sbom/` (SBOM formats, VEX, and worked examples in both CycloneDX and SPDX); more material is planned as the underlying legislation develops (new harmonised standards, delegated/implementing acts, Commission guidance, and the still-unmirrored EUCC scheme implementing act).
 
 ## Feedback
 
@@ -142,11 +142,15 @@ Have a question, a use case to share, or want to suggest what should be covered 
 
 ## License
 
-This content is distributed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license.
+This work — the **Hardware Compliance Knowledge Base** (all files in this repository, unless an individual file states otherwise) — is licensed under the **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)** license. Copyright © 2026 Platanor Technologies.
 
-This means you're free to copy, redistribute, adapt, and even use these materials commercially — provided you give attribution: credit **Platanor Technologies** ([platanor.com](https://platanor.com)) as the source and link to the license.
+You're free to copy, redistribute, adapt, and even use these materials commercially, as long as you give attribution. Use this line, with a link to the repository:
 
-Full license text: [creativecommons.org/licenses/by/4.0](https://creativecommons.org/licenses/by/4.0/). Details in the [`LICENSE`](./LICENSE) file.
+> Hardware Compliance Knowledge Base by Platanor Technologies (https://platanor.com), licensed under CC BY 4.0 — https://github.com/Platanor/hardware-compliance-handbook
+
+**Exception — [`primary-sources/`](primary-sources/):** the texts of EU legal acts there are not our work and are not under CC BY 4.0; their reuse is governed by Commission Decision 2011/833/EU (source: EUR-Lex). Our own headers and annotations in those files are CC BY 4.0. We don't reproduce the text of paid standards (EN, IEC, ISO, ETSI) — we only cite them.
+
+The full scope, the exceptions, and the attribution line are in [`NOTICE`](NOTICE); the license legal code is in [`LICENSE`](LICENSE).
 
 ---
 
